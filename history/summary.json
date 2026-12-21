@@ -52,7 +52,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/rndsillog.com.ico",
     "slug": "rnd-sillog",
     "status": "down",
-    "uptime": "28.12%",
+    "uptime": "28.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -63,7 +63,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 10,
+      "2026-12-21": 1227,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -482,17 +482,17 @@
     "url": "https://community.dev.zarathu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/community.dev.zarathu.com.ico",
     "slug": "community-dev",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.70%",
-    "time": 1126,
-    "timeDay": 930,
-    "timeWeek": 924,
-    "timeMonth": 904,
-    "timeYear": 1217,
+    "time": 1125,
+    "timeDay": 792,
+    "timeWeek": 890,
+    "timeMonth": 896,
+    "timeYear": 1216,
     "dailyMinutesDown": {
       "2026-01-22": 31,
       "2026-04-09": 173,
@@ -502,7 +502,8 @@
       "2026-08-11": 159,
       "2026-08-12": 43,
       "2026-11-06": 205,
-      "2026-11-23": 16
+      "2026-11-23": 16,
+      "2026-12-21": 0
     }
   }
 ]
